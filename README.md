@@ -2,7 +2,10 @@
 
 A LEGO-based robot controlled wirelessly using a LEGO Bluetooth (BLE) remote and an **M5Stack Atom Matrix**.
 
-The project combines LEGO mechanics with M5Stack hardware, allowing the robot to control motors and display status information through its built-in 5×5 RGB LED matrix.
+The project combines LEGO bricks with M5Stack hardware.
+<img width="1071" height="1428" alt="image" src="https://github.com/user-attachments/assets/52ad5c87-5d90-4960-9cb6-c22c3a184aa7" />
+
+It allows to use much smaller components than original bricks.
 
 ## Hardware
 
